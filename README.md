@@ -21,7 +21,7 @@ Assistant Chef de Projet @ **Syngenta** · Freelance @ **CodeByToma**
 ### À propos
 
 En alternance chez **Syngenta** (Assistant Chef de Projet), je poursuis mon M2 Lead Developer Full-Stack à ENSITECH SQY.  
-Parcours full-stack + gestion de projet — aussi disponible via **[CodeByToma](https://www.codebytoma.dev/)** pour sites et apps sur mesure.
+Parcours full-stack + gestion de projet, aussi disponible via **[CodeByToma](https://www.codebytoma.dev/)** pour sites et apps sur mesure.
 
 ---
 
