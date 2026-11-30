@@ -9,7 +9,7 @@ Assistant Chef de Projet @ **Syngenta** · Freelance @ **CodeByToma**
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-codebytoma.dev-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://www.codebytoma.dev/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-codebytoma.fr-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://www.codebytoma.fr/portfolio)
 [![CV](https://img.shields.io/badge/CV-Voir-1E3A5F?style=for-the-badge)](https://cvdesignr.com/p/D0olpdznxx2moVn)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-toma--chang-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/toma-chang)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:toma11chang@gmail.com)
@@ -21,7 +21,7 @@ Assistant Chef de Projet @ **Syngenta** · Freelance @ **CodeByToma**
 ### À propos
 
 En alternance chez **Syngenta** (Assistant Chef de Projet), je poursuis mon M2 Lead Developer Full-Stack à ENSITECH SQY.  
-Parcours full-stack + gestion de projet, aussi disponible via **[CodeByToma](https://www.codebytoma.dev/)** pour sites et apps sur mesure.
+Parcours full-stack + gestion de projet, aussi disponible via **[CodeByToma](https://www.codebytoma.fr/)** pour sites et apps sur mesure.
 
 ---
 
