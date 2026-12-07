@@ -43,6 +43,19 @@ Parcours full-stack + gestion de projet, aussi disponible via **[CodeByToma](htt
 
 ---
 
+### IA
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Vercel%20AI%20SDK-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel AI SDK" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-3B82F6?style=flat-square&logo=robot&logoColor=white" alt="Prompt Engineering" />
+</p>
+
+---
+
 <div align="center">
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=CHANG-Toma&theme=radical&hide_border=true&ring=3B82F6&fire=60A5FA&currStreakLabel=3B82F6&background=0F172A)
