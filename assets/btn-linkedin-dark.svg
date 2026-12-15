@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="32" viewBox="0 0 128 32" role="img" aria-label="03 LinkedIn">
-  <polygon points="0.5,0.5 119.5,0.5 127.5,8.5 127.5,31.5 0.5,31.5" fill="#0D2442" stroke="#5EA8F0" stroke-width="1"/>
-  <text x="12" y="20" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#f9fafb">[03] <tspan font-weight="600" fill="#ECF5FF">LinkedIn</tspan></text>
-  <text x="116" y="20" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" fill="#f9fafb">&#8599;</text>
-</svg>
