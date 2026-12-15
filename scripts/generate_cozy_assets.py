@@ -105,8 +105,11 @@ def build_header(mode: str, data_uri: str) -> str:
     t = THEMES[mode]
     uid = f"hdr-{mode}"
     # Real CodeByToma.png embedded + CSS spin (works when SVG is loaded as <img>)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="846" height="180" viewBox="0 0 846 180" role="img" aria-label="Toma Chang — CodeByToma">
-  <title>Toma Chang — CodeByToma</title>
+    # Zoom logo ~18% inside the circular clip
+    logo_size = 156
+    logo_off = -(logo_size / 2)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="846" height="180" viewBox="0 0 846 180" role="img" aria-label="Toma Chang CodeByToma">
+  <title>Toma Chang CodeByToma</title>
   <defs>
     <linearGradient id="g-{uid}" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="{t["bg"]}"/>
@@ -146,7 +149,7 @@ def build_header(mode: str, data_uri: str) -> str:
   <g transform="translate(740 90)">
     <circle cx="0" cy="0" r="70" fill="{t["panel"]}" stroke="{t["wash"]}" stroke-width="2"/>
     <g class="logo-spin-{uid}" clip-path="url(#clip-{uid})">
-      <image href="{data_uri}" xlink:href="{data_uri}" x="-66" y="-66" width="132" height="132"/>
+      <image href="{data_uri}" xlink:href="{data_uri}" x="{logo_off}" y="{logo_off}" width="{logo_size}" height="{logo_size}"/>
     </g>
   </g>
 </svg>

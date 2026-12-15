@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-profile-dark.svg" />
-  <img src="./assets/header-profile-light.svg" alt="Toma Chang — CodeByToma" width="100%" />
+  <img src="./assets/header-profile-light.svg" alt="Toma Chang CodeByToma" width="100%" />
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A67C52&center=true&vCenter=true&width=560&height=40&lines=Next.js;Django;CrewAI" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A67C52&center=true&vCenter=true&width=560&height=40&lines=Full-Stack+Developer;Next.js+%7C+Django+%7C+CrewAI" alt="typing" />
 
 <br />
 
@@ -21,12 +21,12 @@
 ### À propos
 
 En alternance chez **Syngenta** (Assistant Chef de Projet), je poursuis mon M2 Lead Developer Full-Stack à ENSITECH SQY.  
-Parcours full-stack + gestion de projet — aussi disponible via **[CodeByToma](https://www.codebytoma.fr/)** pour sites et apps sur mesure.
+Parcours full-stack + gestion de projet, aussi disponible via **[CodeByToma](https://www.codebytoma.fr/)** pour sites et apps sur mesure.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-botbytoma-dark.svg" />
-    <img src="./assets/bento-botbytoma-light.svg" alt="BotByToma — end-to-end apps &amp; AI system design" width="100%" />
+    <img src="./assets/bento-botbytoma-light.svg" alt="BotByToma end-to-end apps and AI system design" width="100%" />
   </picture>
 </p>
 
