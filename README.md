@@ -5,7 +5,7 @@
   <img src="./assets/header-profile-light.svg" alt="Toma Chang — CodeByToma" width="100%" />
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A67C52&center=true&vCenter=true&width=560&height=40&lines=Full-Stack+Developer;TypeScript+%7C+React+%7C+Next.js+%7C+Symfony" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A67C52&center=true&vCenter=true&width=560&height=40&lines=Next.js;Django;CrewAI" alt="typing" />
 
 <br />
 
@@ -35,7 +35,7 @@ Parcours full-stack + gestion de projet — aussi disponible via **[CodeByToma](
 ### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,symfony,laravel,php,postgres,docker,git,tailwind,nginx,vercel" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,django,symfony,laravel,php,postgres,docker,git,tailwind,nginx,vercel" alt="stack" />
 </p>
 
 ---
