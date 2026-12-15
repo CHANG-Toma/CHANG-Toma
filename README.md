@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-cozy-dark.svg?v=2" />
-  <img src="./assets/header-cozy-light.svg?v=2" alt="Toma Chang — CodeByToma" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-profile-dark.svg" />
+  <img src="./assets/header-profile-light.svg" alt="Toma Chang — CodeByToma" width="100%" />
 </picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A67C52&center=true&vCenter=true&width=560&height=40&lines=Full-Stack+Developer;TypeScript+%7C+React+%7C+Next.js+%7C+Symfony" alt="typing" />
@@ -25,8 +25,8 @@ Parcours full-stack + gestion de projet — aussi disponible via **[CodeByToma](
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/widget-bento-row-dark.svg?v=2" />
-    <img src="./assets/widget-bento-row-light.svg?v=2" alt="BotByToma — end-to-end apps &amp; AI system design" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-botbytoma-dark.svg" />
+    <img src="./assets/bento-botbytoma-light.svg" alt="BotByToma — end-to-end apps &amp; AI system design" width="100%" />
   </picture>
 </p>
 

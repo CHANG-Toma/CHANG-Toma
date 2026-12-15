@@ -263,8 +263,8 @@ def main() -> None:
     data_uri = logo_data_uri()
     files = {}
     for mode in ("light", "dark"):
-        files[f"header-cozy-{mode}.svg"] = build_header(mode, data_uri)
-        files[f"widget-bento-row-{mode}.svg"] = build_bento(mode)
+        files[f"header-profile-{mode}.svg"] = build_header(mode, data_uri)
+        files[f"bento-botbytoma-{mode}.svg"] = build_bento(mode)
 
     for name, content in files.items():
         path = ASSETS / name
