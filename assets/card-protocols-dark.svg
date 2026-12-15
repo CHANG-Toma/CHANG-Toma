@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="417" height="198" viewBox="0 0 417 198" role="img" aria-label="DWG-01 · NET PROTOCOLS Protocols">
+  <title>DWG-01 · NET PROTOCOLS Protocols</title>
+  <defs>
+    <pattern id="gmin-c-protocols-dark" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#112D52" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="gmaj-c-protocols-dark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="url(#gmin-c-protocols-dark)"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1B4272" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="416" height="197" fill="#0A1E38"/>
+  <rect x="1" y="1" width="415" height="196" fill="url(#gmaj-c-protocols-dark)"/>
+  <rect x="0.5" y="0.5" width="416" height="197" fill="none" stroke="#5EA8F0" stroke-width="1.1"/>
+  <rect x="6.5" y="6.5" width="404" height="185" fill="none" stroke="#28558A" stroke-width="0.7"/>
+
+  <polygon points="14,12 185,12 192,19 192,32 14,32" fill="#f9fafb"/>
+  <text x="22" y="25.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" fill="#07162A">DWG-01 · NET PROTOCOLS</text>
+  <text x="398" y="25.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="600" fill="#B3D4F7">protocols.codebytoma.fr &#8599;</text>
+  <line x1="14" y1="42.5" x2="402" y2="42.5" stroke="#28558A" stroke-width="0.9"/>
+
+  <text x="18" y="74" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="21" font-weight="800" letter-spacing="-0.3" fill="#ECF5FF">Protocols</text>
+  <text x="18" y="100" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="12" fill="#B3D4F7">Schémas interactifs pour apprendre</text>
+  <text x="18" y="119" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="12" fill="#B3D4F7">DNS, HTTPS et la stack réseau web.</text>
+
+  <rect x="322" y="56" width="76" height="64" fill="#07162B" stroke="#28558A" stroke-width="0.9"/><rect x="332" y="62" width="56" height="12" fill="none" stroke="#ECF5FF" stroke-width="1.2"/><text x="360" y="71" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="7" fill="#f9fafb">APP</text><rect x="332" y="76" width="56" height="12" fill="#f9fafb" fill-opacity="0.18" stroke="#f9fafb" stroke-width="1.1"/><text x="360" y="85" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="7" fill="#ECF5FF">TLS</text><rect x="332" y="90" width="56" height="12" fill="none" stroke="#28558A" stroke-width="1.1"/><text x="360" y="99" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="7" fill="#ECF5FF">TCP</text><line x1="360" y1="102" x2="360" y2="112" stroke="#2DD4BF" stroke-width="1.2"/><circle cx="360" cy="114" r="3" fill="#2DD4BF"/><text x="360" y="131" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8" fill="#72A2D4">SCHEMATIC</text>
+
+  <line x1="14" y1="156.5" x2="402" y2="156.5" stroke="#28558A" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="18" y="176" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" fill="#72A2D4"><tspan fill="#f9fafb" font-weight="700">BOM:</tspan> TypeScript · MCP · DNS · HTTPS · 1 ★</text>
+  <text x="398" y="176" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" font-weight="700" fill="#f9fafb">&#8594;</text>
+</svg>

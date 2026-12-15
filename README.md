@@ -1,27 +1,70 @@
-<div align="center">
+<!-- Architectural Blueprint CAD · GitSkins theme for @CHANG-Toma -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:3B82F6&height=160&section=header&text=TOMA%20CHANG&fontSize=42&fontColor=F8FAFC&fontAlignY=40&animation=fadeIn" width="100%" alt="banner" />
+<p align="center">
+  <a href="https://www.codebytoma.dev/portfolio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <img src="./assets/hero-light.svg" alt="CHANG-Toma — Architectural Blueprint CAD GitHub Profile" width="100%" />
+    </picture>
+  </a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&multiline=true&width=620&height=70&lines=Full-Stack+Developer+%26+Project+Lead;TypeScript+%7C+React+%7C+Next.js+%7C+Symfony+%7C+Docker" alt="typing" />
+<p align="center">
+  <a href="https://www.codebytoma.dev/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><img src="./assets/btn-portfolio-light.svg" alt="[01] codebytoma.dev" height="32" /></picture></a>
+  <a href="https://cvdesignr.com/p/D0olpdznxx2moVn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cv-dark.svg" /><img src="./assets/btn-cv-light.svg" alt="[02] CV Designr" height="32" /></picture></a>
+  <a href="https://www.linkedin.com/in/toma-chang"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><img src="./assets/btn-linkedin-light.svg" alt="[03] LinkedIn" height="32" /></picture></a>
+  <a href="https://github.com/CHANG-Toma?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg" /><img src="./assets/btn-github-light.svg" alt="[04] @CHANG-Toma" height="32" /></picture></a>
+</p>
 
-**M2 Lead Developer Full-Stack** · ENSITECH SQY  
-Assistant Chef de Projet @ **Syngenta** · Freelance @ **CodeByToma**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <img src="./assets/about-light.svg" alt="À propos — Toma Chang" width="100%" />
+  </picture>
+</p>
 
-<br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-widgets-dark.svg" />
+    <img src="./assets/sec-widgets-light.svg" alt="SEC. W-W DIY Bento Widgets" width="100%" />
+  </picture>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-codebytoma.fr-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://www.codebytoma.fr/portfolio)
-[![CV](https://img.shields.io/badge/CV-Voir-1E3A5F?style=for-the-badge)](https://cvdesignr.com/p/D0olpdznxx2moVn)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-toma--chang-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/toma-chang)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:toma11chang@gmail.com)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/widget-bento-row-dark.svg" />
+    <img src="./assets/widget-bento-row-light.svg" alt="Pixel Companion Mochi + Hot Brew + Rainy Compile" width="100%" />
+  </picture>
+</p>
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg" />
+    <img src="./assets/sec-work-light.svg" alt="SEC. A-A Selected Systems" width="100%" />
+  </picture>
+</p>
 
----
+<p align="center">
+  <a href="https://protocols.codebytoma.fr/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-protocols-dark.svg" /><img src="./assets/card-protocols-light.svg" alt="DWG-01 Protocols" width="49%" /></picture></a>&nbsp;<a href="https://github.com/CHANG-Toma/NexaFrame"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-nexaframe-dark.svg" /><img src="./assets/card-nexaframe-light.svg" alt="DWG-02 NexaFrame" width="49%" /></picture></a>
+</p>
 
-### À propos
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg" />
+    <img src="./assets/sec-activity-light.svg" alt="SEC. B-B Contribution Telemetry" width="100%" />
+  </picture>
+</p>
 
-En alternance chez **Syngenta** (Assistant Chef de Projet), je poursuis mon M2 Lead Developer Full-Stack à ENSITECH SQY.  
-Parcours full-stack + gestion de projet, aussi disponible via **[CodeByToma](https://www.codebytoma.fr/)** pour sites et apps sur mesure.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CHANG-Toma/CHANG-Toma/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/CHANG-Toma/CHANG-Toma/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution skyline" width="100%" />
+</p>
 
 ---
 
@@ -32,34 +75,5 @@ Parcours full-stack + gestion de projet, aussi disponible via **[CodeByToma](htt
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white" alt="Symfony" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <sub>Styled with <a href="https://gitskins.blessc.com">GitSkins</a> · Architectural Blueprint CAD</sub>
 </p>
-
----
-
-### IA
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Vercel%20AI%20SDK-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel AI SDK" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-3B82F6?style=flat-square&logo=robot&logoColor=white" alt="Prompt Engineering" />
-</p>
-
----
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=CHANG-Toma&theme=radical&hide_border=true&ring=3B82F6&fire=60A5FA&currStreakLabel=3B82F6&background=0F172A)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:1E3A5F,100:0F172A&height=90&section=footer&animation=fadeIn" width="100%" alt="footer" />
-
-</div>
